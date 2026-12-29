@@ -617,7 +617,7 @@ body{background:var(--paper);color:var(--ink)}
 @media(prefers-reduced-motion:reduce){
   .restaurant-card,.menu-card,.button{transition:none!important;transform:none!important}
 }
-/дизайн правки/
+/* дизайн правки */
 
 body {
   font-family: 'Manrope', sans-serif;
